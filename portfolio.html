@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishikarthic S | Mechatronics Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header */
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        h1 { font-size: 2.5rem; margin: 0; color: var(--accent); }
+        .tagline { font-size: 1.1rem; color: var(--text-dim); margin: 5px 0; }
+        
+        .contact-links { margin-top: 15px; }
+        .contact-links a { 
+            color: var(--text-main); 
+            text-decoration: none; 
+            margin-right: 20px; 
+            font-size: 0.9rem;
+            border: 1px solid var(--border);
+            padding: 5px 12px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+        .contact-links a:hover { background: var(--accent); color: var(--bg-color); border-color: var(--accent); }
+
+        /* Sections */
+        h2 { font-size: 1.5rem; color: var(--accent); text-transform: uppercase; letter-spacing: 1px; margin-top: 40px; }
+        
+        .summary-text { font-size: 1.1rem; color: var(--text-main); text-align: justify; }
+
+        /* Grid for Competencies */
+        .competencies-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .comp-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .comp-card h3 { margin-top: 0; color: var(--accent); font-size: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 5px; }
+        .comp-card ul { padding-left: 20px; margin-bottom: 0; }
+        .comp-card li { margin-bottom: 8px; font-size: 0.95rem; }
+
+        /* Projects */
+        .project-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid var(--accent);
+            margin-top: 20px;
+        }
+
+        .tech-tag {
+            display: inline-block;
+            background: #0ea5e9;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            font-weight: bold;
+        }
+
+        .contribution-list { color: var(--text-dim); font-size: 0.95rem; }
+
+        /* Contact Form */
+        form { background: var(--card-bg); padding: 25px; border-radius: 8px; margin-top: 20px; }
+        input, textarea { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: 1px solid var(--border); background: var(--bg-color); color: white; box-sizing: border-box; }
+        button { background: var(--accent); color: var(--bg-color); padding: 12px 30px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; width: 100%; }
+
+        @media (max-width: 600px) {
+            .competencies-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Rishikarthic S</h1>
+        <p class="tagline">B.E. Mechatronics Engineering Student</p>
+        <div class="contact-links">
+            <a href="mailto:rishikarthics@gmail.com">📧 rishikarthics@gmail.com</a>
+            <a href="https://www.linkedin.com/in/s-rishikarthic" target="_blank">🔗 LinkedIn</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>Professional Summary</h2>
+        <p class="summary-text">
+            B.E. Mechatronics Engineering student with a strong foundation in automation, instrumentation systems, and PLC programming. Passionate about applying control systems, sensors, and mechanical–electrical integration to real-world industrial problems. Seeking internship opportunities and higher studies to enhance hands-on experience in automation, robotics, and smart manufacturing systems.
+        </p>
+    </section>
+
+    <section id="competencies">
+        <h2>Core Competencies</h2>
+        <div class="competencies-grid">
+            <div class="comp-card">
+                <h3>STRATEGY & SOFT SKILLS</h3>
+                <ul>
+                    <li>Strong critical thinking and problem-solving ability</li>
+                    <li>Active listener with clear and effective communication skills</li>
+                    <li>Well-organized; managing academic and project tasks efficiently</li>
+                    <li>Quick learner with adaptability to new tools and technologies</li>
+                </ul>
+            </div>
+            <div class="comp-card">
+                <h3>TECHNICAL SKILLS</h3>
+                <ul>
+                    <li><strong>Programming:</strong> Python</li>
+                    <li><strong>Design:</strong> AutoCAD, SolidWorks (Basic 2D drafting)</li>
+                    <li><strong>Integration:</strong> Wiring, soldering, hardware–software integration</li>
+                    <li><strong>Automation:</strong> PLC programming (ABB, Delta), Ladder Logic</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Project</h2>
+        <div class="project-card">
+            <h3>PLC-Based Juice Vending Machine</h3>
+            <p>
+                <span class="tech-tag">ABB PLC</span>
+                <span class="tech-tag">Ladder Logic</span>
+                <span class="tech-tag">Automation Builder</span>
+            </p>
+            <p>Designed and implemented an automated juice vending system controlled through PLC-based ladder logic. The system dispenses juice based on user input via pushbuttons.</p>
+            <p><strong>Key Contributions:</strong></p>
+            <ul class="contribution-list">
+                <li>Programmed the PLC using ladder logic to manage fluid timing and dispensing sequences.</li>
+                <li>Performed precision soldering, cutting, and wiring of electronic and mechanical components.</li>
+                <li>Successfully integrated industrial hardware with control logic for a seamless user interface.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Inquiry & Collaboration</h2>
+        <form action="mailto:rishikarthics@gmail.com" method="post" enctype="text/plain">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="4" placeholder="Message regarding automation projects or opportunities..."></textarea>
+            <button type="submit">SEND MESSAGE</button>
+        </form>
+    </section>
+
+    <footer style="text-align: center; margin-top: 60px; color: var(--text-dim); font-size: 0.8rem;">
+        <p>&copy; 2026 Rishikarthic S | Designed for Mechatronics Excellence</p>
+    </footer>
+</div>
+
+</body>
+</html>
